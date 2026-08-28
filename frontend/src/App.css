@@ -1,0 +1,436 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(37, 99, 235, 0.18),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(30, 64, 175, 0.15),
+      transparent 25%
+    ),
+    linear-gradient(135deg, #eff6ff, #f8fafc 50%, #eef2ff);
+
+  color: #0f172a;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 35px 50px;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+  background: white;
+  padding: 24px 28px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.07);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.6px;
+}
+
+.header p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* ================= HEADER BUTTONS ================= */
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.add-btn,
+.sync-btn {
+  border: none;
+  padding: 12px 19px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.add-btn:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+}
+
+.sync-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.sync-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* ================= MESSAGE ================= */
+
+.message {
+  background: #ecfdf5;
+  color: #166534;
+  padding: 13px 17px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+  border: 1px solid #bbf7d0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ================= STATS ================= */
+
+.stats-card {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  padding: 22px 25px;
+  border-radius: 15px;
+  width: 250px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.18);
+}
+
+.stats-card h3 {
+  margin: 0;
+  color: #dbeafe;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stats-card p {
+  margin: 8px 0 0;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+/* ================= ADD FORM ================= */
+
+.add-form,
+.edit-form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.add-form h2,
+.edit-form h2 {
+  margin: 0 0 20px;
+  font-size: 20px;
+  color: #1e293b;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  margin-bottom: 18px;
+}
+
+.form-grid input,
+.edit-form input {
+  padding: 12px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-grid input:focus,
+.edit-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.edit-form input {
+  margin-right: 10px;
+  margin-bottom: 12px;
+}
+
+.add-submit-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 19px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-submit-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ================= EDIT BUTTONS ================= */
+
+.update-btn,
+.cancel-btn {
+  border: none;
+  cursor: pointer;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.update-btn {
+  background: #16a34a;
+  color: white;
+  margin-right: 8px;
+}
+
+.update-btn:hover {
+  background: #15803d;
+}
+
+.cancel-btn {
+  background: #64748b;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: #475569;
+}
+
+/* ================= TABLE CARD ================= */
+
+.table-container {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.07);
+  overflow-x: auto;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.table-header h2 {
+  margin: 0;
+  font-size: 21px;
+  color: #1e293b;
+}
+
+/* ================= FILTERS ================= */
+
+.filters {
+  display: flex;
+  gap: 10px;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+  transition: 0.2s;
+}
+
+.filters input {
+  width: 240px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+/* ================= TABLE ================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+th {
+  text-align: left;
+  background: #f1f5f9;
+  padding: 14px;
+  color: #475569;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+td {
+  padding: 15px 14px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #334155;
+}
+
+tbody tr {
+  transition: background 0.15s ease;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* ================= SKILLS ================= */
+
+.skill {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid #dbeafe;
+}
+
+/* ================= ACTION BUTTONS ================= */
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  cursor: pointer;
+  padding: 8px 13px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  background: #f59e0b;
+  color: white;
+  margin-right: 7px;
+}
+
+.edit-btn:hover {
+  background: #d97706;
+  transform: translateY(-1px);
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: translateY(-1px);
+}
+
+/* ================= EMPTY STATE ================= */
+
+.no-results {
+  text-align: center;
+  padding: 35px;
+  color: #64748b;
+}
+
+/* ================= RESULT COUNT ================= */
+
+.result-count {
+  margin: 18px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .app {
+    padding: 20px 15px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .header-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-btn,
+  .sync-btn {
+    width: 100%;
+  }
+
+  .stats-card {
+    width: 100%;
+  }
+
+  .table-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .filters {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edit-form input {
+    width: 100%;
+    margin-right: 0;
+  }
+}

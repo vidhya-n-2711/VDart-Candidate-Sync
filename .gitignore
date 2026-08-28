@@ -1,0 +1,4 @@
+backend/credentials.json
+backend/vendor/
+backend/.env
+frontend/node_modules/
